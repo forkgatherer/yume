@@ -1,8 +1,33 @@
 {
   "product": "yume",
-  "latest": "0.57.1",
+  "latest": "0.58.3",
   "baseUrl": "https://github.com/aofp/yume/releases/download/",
   "releases": [
+    {
+      "version": "0.58.3",
+      "date": "2026-12-21",
+      "notes": "ea026eba release 0.58.3: claude opus 5.6 and sonnet 5.6, followups steered into the running turn, memory editor, loop and schedule editors, phone view for remote access, codex shells through RunBash, quit checks for running work, resumed-conversation cost and model fixes",
+      "downloads": {
+        "linux_rpm_arm": "yume-0.58.3-1.aarch64.rpm",
+        "linux_rpm": "yume-0.58.3-1.x86_64.rpm",
+        "linux_deb": "yume_0.58.3_amd64.deb",
+        "windows_arm": "yume_0.58.3_arm64-setup.exe",
+        "linux_deb_arm": "yume_0.58.3_arm64.deb",
+        "mac_arm": "yume_0.58.3_arm64.pkg",
+        "windows": "yume_0.58.3_x64-setup.exe",
+        "mac": "yume_0.58.3_x64.pkg"
+      },
+      "checksums": {
+        "linux_rpm_arm": "445fa5b2f50019bf0ab2cc0744eb041a0f8cf698870e379fc0908daf5ff71095",
+        "linux_rpm": "7cf3a91602db1d624c0bb62a92d5e4c3c42e1e09a4f77b7c22c9b95272ca23ae",
+        "linux_deb": "6f4b5ecbbe096f22b6b53b4762bd8d409926b729c4a46946e207a9b575eb2a9e",
+        "windows_arm": "abfabf4e143d6525bc42f7b4e9cf97d66899ea15b3ef4a34564b3d9fb5857df9",
+        "linux_deb_arm": "43fd61d1e97ca26689f5fedae5c1d1ec34183fe2a44e5fa005c6bbedd9d8eeb7",
+        "mac_arm": "dad1e1dd580ee283286323e994b778e5f66bcaf048f3165745f0a4ce2e0823d5",
+        "windows": "38f8755fa515772b03b7f7890f54231797d3d9ae443dab8898b4e62039dc33f7",
+        "mac": "01ebea022f4de832d67b31bb02022c2b0c8cfd527ac25480a4d7fefd72dc5535"
+      }
+    },
     {
       "version": "0.57.1",
       "date": "2026-12-12",
